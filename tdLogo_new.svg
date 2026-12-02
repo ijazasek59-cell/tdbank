@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Artwork" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 205.43 183.6">
+  <defs>
+    <style>
+      .cls-1 {
+        mask: url(#mask);
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #2fbf00;
+      }
+    </style>
+    <mask id="mask" x="0" y="0" width="205.51" height="183.6" maskUnits="userSpaceOnUse">
+      <g id="mask0_9205_151" data-name="mask0 9205 151">
+        <path class="cls-2" d="M205.51,0H.07v183.6h205.44V0Z"/>
+      </g>
+    </mask>
+  </defs>
+  <g class="cls-1">
+    <g>
+      <path class="cls-3" d="M205.43,0H0v183.6h205.43V0Z"/>
+      <path class="cls-2" d="M135.44,145.29h-47.85V59.15h24.04v70.88h23.12c15.96,0,22.66-11.05,22.66-39.5s-7.62-36.93-23.81-36.93h-52.72v91.69h-23.8V53.6H22.14v-15.29h118.86c28.66,0,42.29,14.82,42.29,52,0,48.98-20.33,54.98-47.84,54.98"/>
+    </g>
+  </g>
+</svg>
